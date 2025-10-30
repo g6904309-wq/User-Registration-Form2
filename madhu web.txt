@@ -1,0 +1,17 @@
+<html>
+<head>
+<title>form creation</title>
+</head>
+<body>
+<h2>SIMPLE FORM</h2>
+<form>
+<label>Name:</label>
+<input type="text"><br><br>
+<label>class:</label>
+<input type="text"><br><br>
+<label>mark:</label>
+<input type="pwd"><br><br>
+<button>Submit</button>
+</form>
+</body>
+</html>
